@@ -1,1 +1,1 @@
-Welcome to the test2 wiki!
+Welcome to Home
