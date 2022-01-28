@@ -1,4 +1,4 @@
-**Wiki**
+**Event Streaming**
 
 * [Home](https://github.com/thenewboston-developers/thenewboston/wiki)
 
