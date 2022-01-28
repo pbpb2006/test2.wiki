@@ -4,4 +4,4 @@
 
 **Getting Started on Windows**
 
-* [Installing Something](www.google.com)
+* [Do Something](https://github.com/pbpb2006/test)
