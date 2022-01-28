@@ -1,6 +1,6 @@
 **API**
 
-* [Home](https://github.com/thenewboston-developers/thenewboston/wiki)
+* [API Stuff](https://github.com/thenewboston-developers/thenewboston/wiki)
 
 **Event Streaming**
 
