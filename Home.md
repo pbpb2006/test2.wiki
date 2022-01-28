@@ -4,4 +4,4 @@
 
 **Getting Started on Windows**
 
-* [Installing Something](https://github.com/thenewboston-developers/thenewboston/wiki/Installing-and-Configuring-XAMPP)
+* [Installing Something](www.google.com)
